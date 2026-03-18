@@ -1,0 +1,1 @@
+ffffpython -u "c:\Users\johnny.fsilva6\OneDrive - SENAC - SP\Projetopython\Desktop\3 Manipulação de Arquivos CSV.py"

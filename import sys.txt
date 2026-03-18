@@ -1,0 +1,9 @@
+import sys
+from PyQt5 import uic
+from PyQt5.QtWidgets import QApplication
+
+app = QApplication(sys.argv)
+
+janela = uic.loadUi("untitled.ui")
+
+def 
